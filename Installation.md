@@ -62,3 +62,8 @@ Lav en ny mappe på skrivebord kaldet ”py”
 * c:\users\Brugernavn>"git clone https://github.com/cp-helsinge/Base1.git"
 
 Luk vinduet, åben mappen på skrivebordet, højreklik i mappen og vælg "Åben i vscode"
+
+
+Terminal vindue i vscode:
+
+git config --global user.email "email@example.com"
